@@ -67,9 +67,9 @@ export default function Hero() {
           <div className="fade-up relative mx-auto w-full max-w-md lg:max-w-none">
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-gradient-to-br from-purple-200 via-purple-100 to-amber-100 shadow-2xl shadow-purple-900/20 sm:aspect-square">
               <img
-                src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80"
-                alt="Volunteers packing food donations for the community"
-                className="h-full w-full object-cover"
+                src="/images/mother-child.jpg"
+                alt="A smiling mother and her young child"
+                className="h-full w-full object-cover object-[60%_50%]"
                 loading="eager"
               />
             </div>

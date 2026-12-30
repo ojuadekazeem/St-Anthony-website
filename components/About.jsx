@@ -8,8 +8,8 @@ export default function About() {
           <div className="relative order-2 lg:order-1">
             <div className="aspect-[4/3] overflow-hidden rounded-3xl bg-gradient-to-br from-purple-100 to-amber-50 shadow-xl shadow-purple-900/10">
               <img
-                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80"
-                alt="Caring hands held together in support"
+                src="/images/two-elders.jpg"
+                alt="Two elderly men sitting together in a field"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />

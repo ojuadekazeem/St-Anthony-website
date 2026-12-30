@@ -1,29 +1,28 @@
-"use client";
-
 const photos = [
   {
-    src: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80",
-    alt: "Volunteers organizing food donations",
+    src: "/images/woman-firewood.jpg",
+    alt: "A smiling woman carrying firewood on her head, with a boy behind her",
+    position: "object-center",
   },
   {
-    src: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=80",
-    alt: "Hands offering a donation box",
+    src: "/images/women-gathering.jpg",
+    alt: "Women in colorful headwraps gathered together",
+    position: "object-[50%_70%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80",
-    alt: "Supportive hands joined together",
+    src: "/images/smiling-man.jpg",
+    alt: "A smiling man carrying a bundle on his shoulder",
+    position: "object-center",
   },
   {
-    src: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
-    alt: "Community members gathered together",
+    src: "/images/mother-child.jpg",
+    alt: "A mother smiling at her young child",
+    position: "object-[60%_50%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80",
-    alt: "Sharing a moment of care and connection",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80",
-    alt: "Warm lights of hope in the evening",
+    src: "/images/two-elders.jpg",
+    alt: "Two elderly men sitting together in a field",
+    position: "object-center",
   },
 ];
 
@@ -48,27 +47,21 @@ export default function Gallery() {
           {photos.map((photo, i) => (
             <figure
               key={photo.src}
-              className={`group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-100 to-amber-50 shadow-md shadow-purple-900/5 ${
-                i === 0 ? "row-span-2 aspect-[3/4] sm:aspect-auto" : "aspect-[4/3]"
+              className={`group relative overflow-hidden rounded-3xl bg-purple-100 shadow-md shadow-purple-900/5 ${
+                i === 0
+                  ? "row-span-2 aspect-[3/4] sm:aspect-auto"
+                  : "aspect-[4/3]"
               }`}
             >
               <img
                 src={photo.src}
                 alt={photo.alt}
                 loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
+                className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${photo.position}`}
               />
             </figure>
           ))}
         </div>
-
-        <p className="mt-8 text-center text-sm text-slate-400">
-          Placeholder imagery — photos of the foundation&apos;s own programs
-          are coming soon.
-        </p>
       </div>
     </section>
   );
