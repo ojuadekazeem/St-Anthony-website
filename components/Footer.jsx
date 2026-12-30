@@ -37,7 +37,7 @@ export default function Footer() {
               <img
                 src="/logo.jpg"
                 alt=""
-                className="h-12 w-12 rounded-full object-cover ring-2 ring-purple-700"
+                className="h-16 w-16 rounded-xl bg-white object-contain"
               />
               <p className="font-[family-name:var(--font-display)] text-xl font-bold text-white">
                 Sts. Anthony &amp; Lydia Foundation
