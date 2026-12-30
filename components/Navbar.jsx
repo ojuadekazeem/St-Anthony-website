@@ -32,24 +32,24 @@ export default function Navbar() {
       }`}
     >
       <nav
-        className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4 sm:px-6"
+        className="mx-auto flex h-24 max-w-7xl items-center justify-between px-4 sm:h-28 sm:px-6"
         aria-label="Main navigation"
       >
-        <a href="#top" className="flex items-center gap-3">
+        <a href="#top" className="flex items-center gap-3 sm:gap-4">
           <img
             src="/logo.jpg"
-            alt="Sts. Anthony & Lydia Foundation logo"
-            className="h-11 w-11 rounded-full object-cover ring-2 ring-purple-200"
+            alt="Saint Anthony & Lydia Foundation logo"
+            className="h-16 w-16 rounded-full object-cover ring-2 ring-purple-200 sm:h-[5.5rem] sm:w-[5.5rem]"
           />
-          <span className="font-[family-name:var(--font-display)] text-base font-bold leading-tight text-purple-950 sm:text-lg">
-            Sts. Anthony &amp; Lydia
-            <span className="block text-xs font-medium text-purple-600">
+          <span className="font-[family-name:var(--font-display)] text-xl font-bold leading-tight text-purple-950 sm:text-3xl">
+            Saint Anthony &amp; Lydia
+            <span className="block text-sm font-medium text-purple-600 sm:text-base">
               Foundation
             </span>
           </span>
         </a>
 
-        <ul className="hidden items-center gap-1 lg:flex">
+        <ul className="hidden items-center gap-1 xl:flex">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -76,14 +76,14 @@ export default function Navbar() {
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
-          className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full text-purple-900 transition-colors hover:bg-purple-50 lg:hidden"
+          className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full text-purple-900 transition-colors hover:bg-purple-50 xl:hidden"
         >
           <Icon path={open ? paths.x : paths.menu} className="h-6 w-6" />
         </button>
       </nav>
 
       {open && (
-        <div className="border-t border-purple-100 bg-white/95 backdrop-blur-md lg:hidden">
+        <div className="border-t border-purple-100 bg-white/95 backdrop-blur-md xl:hidden">
           <ul className="mx-auto max-w-6xl space-y-1 px-4 py-4">
             {links.map((l) => (
               <li key={l.href}>

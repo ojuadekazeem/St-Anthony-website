@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-gradient-to-b from-purple-50 via-white to-white pt-32 pb-16 sm:pt-40 sm:pb-24"
+      className="relative overflow-hidden bg-gradient-to-b from-purple-50 via-white to-white pt-36 pb-16 sm:pt-44 sm:pb-24"
     >
       {/* Decorative blobs */}
       <div
