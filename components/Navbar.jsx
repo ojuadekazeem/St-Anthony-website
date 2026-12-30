@@ -43,9 +43,7 @@ export default function Navbar() {
           />
           <span className="font-[family-name:var(--font-display)] text-xl font-bold leading-tight text-purple-950 sm:text-3xl">
             Saint Anthony &amp; Lydia
-            <span className="block text-sm font-medium text-purple-600 sm:text-base">
-              Foundation
-            </span>
+            <span className="block text-purple-600">Foundation</span>
           </span>
         </a>
 
