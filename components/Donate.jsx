@@ -72,23 +72,6 @@ export default function Donate() {
               100 widows this year. Give directly by bank transfer — every
               naira counts.
             </p>
-
-            <div className="mt-8">
-              <button
-                type="button"
-                disabled
-                aria-disabled="true"
-                title="Online payments coming soon"
-                className="inline-flex w-full cursor-not-allowed items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3.5 text-center text-sm font-semibold text-purple-200 opacity-60 sm:w-auto sm:px-7 sm:text-base"
-              >
-                <Icon path={paths.banknote} className="h-5 w-5 shrink-0" />
-                <span>Donate Online — Coming Soon</span>
-              </button>
-              <p className="mt-3 text-sm text-purple-200/70">
-                Card &amp; online payments (Paystack) are on the way. For now,
-                please use the bank transfer details.
-              </p>
-            </div>
           </div>
 
           <div className="rounded-3xl border border-white/15 bg-white/5 p-5 shadow-2xl backdrop-blur-sm sm:p-8">
