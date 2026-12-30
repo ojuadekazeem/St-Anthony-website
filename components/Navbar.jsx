@@ -41,7 +41,7 @@ export default function Navbar() {
             alt="Saint Anthony & Lydia Foundation logo"
             className="h-16 w-16 rounded-xl bg-white object-contain sm:h-[5.5rem] sm:w-[5.5rem]"
           />
-          <span className="font-[family-name:var(--font-display)] text-xs font-bold leading-tight text-purple-950 sm:text-[0.9375rem]">
+          <span className="font-[family-name:var(--font-display)] text-xs font-bold leading-tight text-purple-950 sm:text-[20px]">
             Saint Anthony &amp; Lydia
             <span className="block text-purple-600">Foundation</span>
           </span>
